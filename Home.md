@@ -6,6 +6,27 @@ All meta data associated to the REPERE corpus
 
 ## Manual
 
+Contains manual annotations
+
+### facePosition
+
+Position of the faces in the annotated frames
+
+### faceSegmentation
+
+Temporal segmentation of the faces appearing in the annotated frames
+
+### OCRSegmentation
+
+Temporal segmentation of the overlaid names appearing in the annotated frames
+
+### speakerSegmentation
+
+Temporal speakers segmentation in the uem parts
+
+### SpokenSegmentation
+
+Temporal segmentation of the pronounced names in the uem parts
 
 
 ## Reference (.ref)
