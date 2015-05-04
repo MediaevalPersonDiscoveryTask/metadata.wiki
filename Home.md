@@ -31,40 +31,15 @@ Temporal segmentation of the pronounced names in the uem parts
 
 ## Reference (.ref)
 
-```
-videoID shotNumber personName
-```
-
-- `videoID`: unique video identifier
-- `shotNumber`: shot number
-- `personName`: person name (according to convention)
+See https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
 
 ## Evidence reference (.eviref)
 
-```
-videoID shotNumber personName evidenceSource
-```
-
-- `videoID`: unique video identifier
-- `shotNumber`: shot number
-- `personName`: person name (according to convention)
-- `evidenceSource`: `audio` or `image` or `both` 
-
+See https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
 
 ## Shot List (shotSegmentation/video.shot)
 
-```
-videoID shotNumber startTime endTime startFrame endFrame
-```
-
-- `videoID`: unique video identifier
-- `shotNumber`: shot number
-- `startTime`: start time in seconds
-- `endTime`: end time in seconds
-- `startFrame`: start frame index
-- `endFrame`: end frame index
-
-
+See https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
 
 ## uri list (uri_lst/uri.set.lst)
 
