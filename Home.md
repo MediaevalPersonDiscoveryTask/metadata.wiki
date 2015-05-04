@@ -31,11 +31,12 @@ Temporal segmentation of the pronounced names in the uem parts
 
 ## Reference (.ref)
 
-See https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
+.ref files provide manual annotation of the list of shots. The file format is described in https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
 
 ## Evidence reference (.eviref)
 
-See https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
+The .eviref files provides the list of shots that can serve as evidence. The file format is described in 
+https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
 
 ## Shot List (shotSegmentation/video.shot)
 
