@@ -74,3 +74,13 @@ videoID waveFile videoAVIFile videoMPEGFile trsFile xgtfFile idxFile
 
 ## segment.uem
 
+Annotated part 
+
+```
+videoID layer startTime endTime
+```
+
+- `videoID`: unique video identifier
+- `layer`: layer id
+- `startTime`: start time in seconds
+- `endTime`: end time in seconds
