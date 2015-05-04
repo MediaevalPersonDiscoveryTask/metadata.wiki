@@ -1,9 +1,8 @@
+# file format
+
 ## trs (video.trs)
 
 Audio manual annotation (speaker identity and speech transcription) in the Transcriber format
-
-
-# file format
 
 ## xgtf (video.xgtf)
 
