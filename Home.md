@@ -31,26 +31,26 @@ Temporal segmentation of the pronounced names in the uem parts
 
 ## Reference (.ref)
 
-.ref files provide manual annotation of the list of shots. The file format is described in https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
+.ref files provide manual annotation of the list of shots. The file format is described at https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
 
 ## Evidence reference (.eviref)
 
-The .eviref files provides the list of shots that can serve as evidence. The file format is described in 
+The .eviref files provides the list of shots that can serve as evidence. The file format is described at 
 https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
 
 ## Shot List (shotSegmentation/video.shot)
 
-See https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
+Automatic segmentation of videos into shots is provided by the task organizers. Participants should rely on this list of shots to return their submissions. The file format is described at https://github.com/MediaevalPersonDiscoveryTask/evaluation/wiki/File-format
 
 ## uri list (uri_lst/uri.set.lst)
+
+Video list of the different dataset used during the REPERE evaluation campaign 
 
 ```
 videoID
 ```
 
 - `videoID`: unique video identifier
-
-
 
 ## data path (dataPath.lst)
 
@@ -67,6 +67,8 @@ videoID waveFile videoAVIFile videoMPEGFile trsFile xgtfFile idxFile
 - `trsFile`: path to the videoID.trs file
 - `xgtfFile`: path to the videoID.xgtf file
 - `idxFile`: path to the videoID.MPEG.idx
+
+Details on the file format provides in the ELDA package is done at https://github.com/MediaevalPersonDiscoveryTask/metadata/wiki/ELDA-package-information
 
 
 ## segment.uem
