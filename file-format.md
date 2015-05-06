@@ -43,7 +43,7 @@ See http://trans.sourceforge.net/
 
 ## Viper (`.xgtf`)
 
-See http://viper-toolkit.sourceforge.net/
+See http://viper-toolkit.sourceforge.net/  
 `.xgtf` files provide overlaid text transcription and faces annotation.
 
 ## Video index (`.idx`)
