@@ -16,14 +16,15 @@ videoID startTime endTime startFrame endFrame trackID personName confidence
 ## Face position (`.position`)
 
 ```
-videoID frame trackID personName polygon
+frame trackID x y w h
 ```
 
-- `videoID`: video identifier
 - `frame`: frame index
 - `trackID`: track identifier
-- `personName`: person name (according to convention)
-- `polygon`: polygon surrounding the face (`x1:y1;x2:y2;...;xn:yn`)
+- `x`: x position (top left corner)
+- `y`: y position (top left corner)
+- `w`: width
+- `h`: height
 
 ## Unpartitioned Evaluation Map (`.uem`) 
 
