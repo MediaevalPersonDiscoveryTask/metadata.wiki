@@ -13,7 +13,7 @@ videoID startTime endTime startFrame endFrame trackID personName confidence
 - `personName`: person name
 - `confidence`: confidence
 
-## Face position (`.position`)
+## Face position (`.facetrack`)
 
 ```
 frame trackID x y w h
